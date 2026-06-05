@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Electron packaged app
+out/
+release/
+*.exe
+*.dmg
+*.AppImage
+
+# Environment & secrets — NEVER commit these
+.env
+.env.local
+.env.*
+config.json
+*.session
+*.session-journal
+
+# electron-store runtime data (stored in %APPDATA%)
+# C:\Users\<user>\AppData\Roaming\phantom-telegram-ai\
+# These are NOT in the project folder, but listed for clarity
+
+# Logs
+*.log
+logs/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
